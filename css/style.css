@@ -14,6 +14,12 @@ body {
     font-family: "Newsreader", serif;
 }
 
+
+form {
+    display: flex;
+    gap: 1rem;
+}
+
 .flex-container {
     height: 100vh;
     display: flex;
@@ -41,14 +47,9 @@ body {
     justify-content: center;   
 }
 
-.city-name {
+.location-name {
     letter-spacing: .2rem;
     padding: 1rem;
-}
-
-.user-inputs {
-    display: flex;
-    gap: 1rem;
 }
 
 #user-input-city {
@@ -56,9 +57,10 @@ body {
     border: .1rem solid var(--dark-blue);
     color: rgb(20, 20, 20);
     border-radius: 1rem;
+    outline: none;
 }
 
-.user-inputs button {
+#search-btn {
     background-color: var(--light-blue);
     cursor: pointer;
     padding: .7rem;
